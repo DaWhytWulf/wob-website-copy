@@ -57,7 +57,7 @@ body>footer.bg-onyx{border-top-width:0;padding-top:4rem}
 .var-cocktails li{margin-top:.6rem;line-height:1.55}
 .var-cocktails strong{color:var(--acc,#fff);font-weight:700}
 .para-indent{text-indent:0}
-@media(min-width:768px){.para-indent{text-align:justify;hyphens:none;-webkit-hyphens:none;text-wrap:pretty}}
+.para-indent{text-align:justify;text-align-last:left;hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;word-break:normal;text-wrap:pretty}
 h1+p,h2+p{max-width:none!important}
 @media(max-width:480px){.sp-h1:not(.fit){font-size:1.7rem;overflow-wrap:normal}.sp-ev-card .ev-title{font-size:.8rem}}
 .mq-rev .mq-track{animation-direction:reverse}
