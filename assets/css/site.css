@@ -5,7 +5,7 @@
 @media (prefers-reduced-motion:reduce){.sp-ph img{transition:opacity .5s ease}}
 .mq{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
 .mq-track{display:flex;width:max-content;gap:1rem;padding:.5rem 0;margin:0;list-style:none;animation:mq-scroll var(--mq-dur,90s) linear infinite}
-.mq:hover .mq-track,.mq:focus-within .mq-track{animation-play-state:paused}
+@media(hover:hover){.mq:hover .mq-track{animation-play-state:paused}}.mq:has(a:focus-visible) .mq-track{animation-play-state:paused}
 @keyframes mq-scroll{to{transform:translateX(calc(-50% - .5rem))}}
 .mq-card{flex:none;width:clamp(19rem,32vw,27rem);height:clamp(9.5rem,14vw,11.5rem)}
 .mq-card a{display:flex;height:100%;border-radius:1.1rem;overflow:hidden;border:1px solid rgba(255,255,255,.1);background-color:rgba(30,30,30,var(--card-opacity));transition:border-color .3s ease}
