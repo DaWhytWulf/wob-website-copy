@@ -51,12 +51,12 @@ body>footer.bg-onyx{border-top-width:0;padding-top:4rem}
 
 /* ---- review copy: client feedback changes ---- */
 .brands-intro{max-width:none!important}
-@media(min-width:1200px){.brands-intro{white-space:nowrap}}
 .lead-one{max-width:none!important}
-@media(min-width:768px){.lead-one{white-space:nowrap}}
 .var-tag{text-transform:none!important;letter-spacing:normal!important}
 .var-cocktails{list-style:none;padding:0;margin:0}
 .var-cocktails li{margin-top:.6rem;line-height:1.55}
 .var-cocktails strong{color:var(--acc,#fff);font-weight:700}
-.para-indent{text-indent:1.75em}
+.para-indent{text-indent:0}
 @media(min-width:768px){.para-indent{text-align:justify;hyphens:auto;-webkit-hyphens:auto}}
+h1+p,h2+p{max-width:none!important}
+@media(max-width:480px){.sp-h1:not(.fit){font-size:1.7rem;overflow-wrap:normal}.sp-ev-card .ev-title{font-size:.8rem}}
